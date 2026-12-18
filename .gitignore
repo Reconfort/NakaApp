@@ -18,3 +18,4 @@ build-status.txt
 # macOS
 .DS_Store
 node_modules
+config.bat
